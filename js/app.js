@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
   loadAchievements();
   loadProjects();
   loadCertificates('ALL');
-  loadEvents();
   setupContactForm();
   setupSmoothScrolling();
   setupNavigationHighlighting();
@@ -95,14 +94,17 @@ function loadProfileData() {
   // About section
   document.getElementById('about-intro-text').textContent = p.about;
   document.getElementById('profile-email').textContent = p.email;
-  document.getElementById('profile-phone').textContent = p.phone;
+  const profilePhoneEl = document.getElementById('profile-phone');
+  if (profilePhoneEl) profilePhoneEl.textContent = p.phone;
   document.getElementById('profile-location').textContent = p.location;
   
   // Contact section placeholders
   document.getElementById('contact-mail-link').href = `mailto:${p.email}`;
   document.getElementById('contact-mail-text').textContent = p.email;
-  document.getElementById('contact-phone-link').href = `tel:${p.phone.replace(/\s+/g, '')}`;
-  document.getElementById('contact-phone-text').textContent = p.phone;
+  const contactPhoneLink = document.getElementById('contact-phone-link');
+  if (contactPhoneLink) contactPhoneLink.href = p.phone ? `tel:${p.phone.replace(/\s+/g, '')}` : '#';
+  const contactPhoneText = document.getElementById('contact-phone-text');
+  if (contactPhoneText) contactPhoneText.textContent = p.phone || '';
   document.getElementById('contact-linkedin').href = p.linkedin;
   document.getElementById('contact-github').href = p.github;
 }
@@ -150,7 +152,9 @@ function loadSkills() {
     activity: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
     rss: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>',
     users: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
-    sliders: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg>'
+    sliders: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg>',
+    database: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>',
+    code: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="skill-svg"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>'
   };
 
   PORTFOLIO_DATA.skills.forEach(skill => {

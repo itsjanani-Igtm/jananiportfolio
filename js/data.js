@@ -14,8 +14,8 @@ const PORTFOLIO_DATA = {
     tagline: "Passionate about Electronics, Communication Systems, and Emerging Technologies.",
     about: "I am an Electronics and Communication Engineering student at Sona College of Technology, holding a solid foundation in digital logic, circuit design, and telecommunications. Driven by high curiosity and technical passion, I actively explore embedded systems, Internet of Things (IoT), and modern signal processors. I am committed to continuous learning, engineering innovation, and solving complex real-world challenges through technology.",
     email: "janani.ece@sonatech.ac.in",
-    phone: "+91 98765 43210",
-    linkedin: "https://linkedin.com/in/janani-v-ece",
+    phone: "",
+    linkedin: "https://www.linkedin.com/in/janani-v-1685b5328?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     github: "https://github.com/janani-ece",
     location: "Salem, Tamil Nadu, India"
   },
@@ -24,14 +24,14 @@ const PORTFOLIO_DATA = {
     {
       institution: "Sona College of Technology",
       degree: "B.E. in Electronics and Communication Engineering",
-      period: "2023 - 2027",
+      period: "2024 - 2028",
       details: "Pursuing engineering degree with a focus on core electronic architectures, high-frequency communication pathways, and digital signal analysis. Active member of ECE Technical Association.",
       status: "CGPA: 8.9 / 10.0"
     },
     {
       institution: "Jothi Matriculation Higher Secondary School",
       degree: "Higher Secondary Certificate (HSC) & SSLC",
-      period: "Completed 2023",
+      period: "Completed 2022",
       details: "Solid academic foundation with outstanding performance in Mathematics, Physics, and Computer Science streams.",
       status: "Distinction Graduate"
     }
@@ -39,112 +39,74 @@ const PORTFOLIO_DATA = {
 
   skills: [
     {
-      name: "Digital Electronics",
+      name: "Python",
       level: 90,
       category: "technical",
-      icon: "cpu",
-      details: "Logic gates design, FPGA basics, sequential & combinational circuits, Verilog HDL basics."
+      icon: "terminal",
+      details: "Object-oriented programming, data structures, scripting, and integration logic."
     },
     {
-      name: "Communication Systems",
+      name: "SQL",
       level: 85,
       category: "technical",
-      icon: "radio",
-      details: "Analog & digital modulation techniques, RF routing, satellite and wireless networks telemetry."
-    },
-    {
-      name: "Embedded Systems",
-      level: 80,
-      category: "technical",
-      icon: "microchip",
-      details: "Microcontroller architectures (8051, AVR, STM32 basics), Arduino and Raspberry Pi interfacing."
+      icon: "database",
+      details: "Relational database management, querying, schema design, and data manipulation."
     },
     {
       name: "C Programming",
       level: 85,
       category: "technical",
-      icon: "terminal",
-      details: "Embedded C, structure algorithms, memory-mapped I/O controls, modular hardware programming."
+      icon: "code",
+      details: "Embedded systems logic, structure algorithms, memory-mapped I/O controls, modular hardware programming."
     },
     {
-      name: "Signal Processing",
-      level: 75,
-      category: "technical",
-      icon: "activity",
-      details: "Fourier analysis, digital filter designs (FIR/IIR), MATLAB-based matrix wave conversions."
-    },
-    {
-      name: "IoT Basics",
-      level: 80,
-      category: "technical",
-      icon: "rss",
-      details: "Sensor networks, ESP8266/ESP32 transceiver configurations, HTTP/MQTT connection structures."
-    },
-    {
-      name: "Teamwork & Collaboration",
+      name: "Good Communicator",
       level: 95,
       category: "professional",
       icon: "users",
-      details: "Led multi-disciplinary ECE lab groups and coordinated technical college events successfully."
-    },
-    {
-      name: "Presentation Skills",
-      level: 90,
-      category: "professional",
-      icon: "sliders",
-      details: "Effectively communicated complex technical research during paper presentations and project expos."
+      details: "Excellent verbal and written communication skills, leading team collaborations and presentations."
     }
   ],
 
   achievements: [
     {
-      title: "Academic Excellence Rank",
+      title: "Semester 2 Topper",
       subtitle: "Sona College of Technology",
-      description: "Secured top-tier class rank continuously maintaining an active cumulative grade point average of 8.9 CGPA.",
+      description: "Achieved the top academic rank (Class Topper) during the second semester of ECE engineering program.",
       icon: "award"
     },
     {
-      title: "Technical Project Expo Winner",
-      subtitle: "National Level Symposium",
-      description: "Bagged a podium position for demonstrating a smart embedded IoT device for utility grids.",
-      icon: "zap"
+      title: "Speakers Forum Winner",
+      subtitle: "Sona Student Speakers Forum",
+      description: "Won First Prize in the Sona Student Speakers Forum, demonstrating outstanding presentation, speech, and communication capabilities.",
+      icon: "award"
     },
     {
-      title: "Peer Teaching Champion",
-      subtitle: "Sona Peer-Learning Program",
-      description: "Mentored 40+ junior students in complex Digital Electronics circuits and Network Analysis modules.",
+      title: "NPTEL Certifications & IoT",
+      subtitle: "NPTEL / Self-Learning",
+      description: "Completed NPTEL Design Thinking course and currently advancing skills in Internet of Things (IoT) technologies.",
+      icon: "shield"
+    },
+    {
+      title: "Peer Tutor",
+      subtitle: "Sona ECE Peer Mentorship",
+      description: "Selected as a Peer Tutor to mentor fellow classmates in complex digital logic circuits and ECE coursework.",
       icon: "book"
     },
     {
-      title: "Advanced Skill Badges",
-      subtitle: "NPTEL & Coursera Pathways",
-      description: "Successfully certified in intensive courses focusing on Microcontroller Architectures & IoT Networks.",
-      icon: "shield"
+      title: "National Symposium Participant",
+      subtitle: "Technical Symposium",
+      description: "Successfully participated in the National Level Technical Symposium, presenting innovative systems research.",
+      icon: "zap"
     }
   ],
 
   projects: [
     {
-      title: "Smart IoT-Based Utilities Grid",
-      image: "assets/projects/iot_grid.jpg",
-      description: "Designed a microcontrolled wireless telemetry node that monitors household power usage in real time and broadcasts digital loads over an MQTT server.",
-      tech: ["Arduino Uno", "ESP8266 Wi-Fi", "Current Sensors", "C Programming"],
-      github: "#",
-      demo: "#"
-    },
-    {
-      title: "Digital Logic Signal Analyzer",
-      image: "assets/projects/logic_analyzer.jpg",
-      description: "Constructed an affordable 8-channel logic signal analyzer interface that translates waveform traces to a graphical UI for circuit debugging.",
-      tech: ["AVR Microchip", "Embedded C", "UART Serial Protocol", "Processing IDE"],
-      github: "#",
-      demo: "#"
-    },
-    {
-      title: "Automated Greenhouse Telemetry",
-      image: "assets/projects/greenhouse.jpg",
-      description: "An integrated sensor array node designed to automate moisture levels and temperature grids inside botanical incubators.",
-      tech: ["Sensors", "Relay Matrix", "PWM Control", "IoT Gateway"],
+      title: "Smart Safety Kit for Vehicles",
+      image: "assets/projects/safety_kit.png",
+      description: "Designed and engineered an integrated smart safety kit for vehicles that monitors driver alertness, detects potential collisions using sensors, and broadcasts real-time safety telemetry and warnings.",
+      tech: ["Microcontroller", "Sensors Array", "RF Telemetry", "C Programming"],
       github: "#",
       demo: "#"
     }
